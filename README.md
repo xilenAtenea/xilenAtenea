@@ -21,7 +21,7 @@ M.S. candidate @ UT Austin · Austin, TX · Open to full-time roles (graduating 
 
 - **Data and Artificial Intelligence Engineer** building data pipelines, LLM/RAG applications, and BI solutions.
 - **M.S. in Business Technology & AI** candidate at **[The University of Texas at Austin](https://www.mccombs.utexas.edu/graduate/specialized-masters/ms-it-and-management/)** (May 2027).
-- Check out my full [resume](https://xilenatenea.onrender.com/) for the complete picture.
+- Check out my full [resume](https://github.com/xilenAtenea/xilenAtenea.github.io/blob/main/CV.%20Atenea%20Rojas-en.pdf) for the complete picture.
 
 <br>
 
@@ -96,7 +96,7 @@ Business Intelligence · Cybersecurity · Sci-Fi Literature · Aerial Dance · L
 
 <div align="center">
 
-[![Resume](https://img.shields.io/badge/Resume-38BDF8?style=for-the-badge&logo=readthedocs&logoColor=white)](https://xilenatenea.onrender.com/)
+[![Resume](https://img.shields.io/badge/Resume-38BDF8?style=for-the-badge&logo=readthedocs&logoColor=white)](https://github.com/xilenAtenea/xilenAtenea.github.io/blob/main/CV.%20Atenea%20Rojas-en.pdf)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/atenea-rojas/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:xar256@my.utexas.edu)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/xilenAtenea)
@@ -106,5 +106,5 @@ Business Intelligence · Cybersecurity · Sci-Fi Literature · Aerial Dance · L
 ---
 
 <div align="center">
-<sub>Thanks for stopping by — see the full <a href="https://xilenatenea.onrender.com/">resume</a> for more details.</sub>
+<sub>Thanks for stopping by — see the full <a href="https://github.com/xilenAtenea/xilenAtenea.github.io/blob/main/CV.%20Atenea%20Rojas-en.pdf">resume</a> for more details.</sub>
 </div>
