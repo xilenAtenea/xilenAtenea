@@ -21,16 +21,14 @@ M.S. candidate @ UT Austin · Austin, TX · Open to full-time roles (graduating 
 
 - **Data and Artificial Intelligence Engineer** building data pipelines, LLM/RAG applications, and BI solutions.
 - **M.S. in Business Technology & AI** candidate at **[The University of Texas at Austin](https://www.mccombs.utexas.edu/graduate/specialized-masters/ms-it-and-management/)** (May 2027).
-- At **Sonatype**: built 20+ Databricks/Looker dashboards for 5+ stakeholders and a Genie Spaces knowledge base that cut response times from hours to ~1 minute; LLM workflows cut an 8+ hour research task to ~2 hours.
-- Currently building an **Azure data pipeline** for Texas government procurement data (Data Factory → Azure SQL) with a Flask / FastAPI / gRPC backend.
 - Check out my full [resume](https://github.com/xilenAtenea/xilenAtenea.github.io/blob/main/CV_Atenea_Rojas.pdf) for the complete picture.
 
 <br>
 
 ## <img width="22" height="22" src="assets/icons/header-languages.svg" align="center" alt=""/> Languages
 
-- 🇬🇧 English — C1
-- 🇪🇸 Spanish — Native
+- English — C1
+- Spanish — Native
 
 <br>
 
